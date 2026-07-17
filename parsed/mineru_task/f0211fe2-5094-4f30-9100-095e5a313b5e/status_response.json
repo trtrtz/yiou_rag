@@ -1,0 +1,11 @@
+{
+  "code": 0,
+  "msg": "ok",
+  "trace_id": "1c5f34eea3ac690841d7ed791e4cb24d",
+  "data": {
+    "task_id": "f0211fe2-5094-4f30-9100-095e5a313b5e",
+    "state": "done",
+    "err_msg": "",
+    "full_zip_url": "https://cdn-mineru.openxlab.org.cn/pdf/2026-07-16/fc7ea762-ae73-4fb0-9ee0-a22d6c706ecd.zip"
+  }
+}
